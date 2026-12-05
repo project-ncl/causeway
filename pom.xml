@@ -60,7 +60,7 @@
     <quarkus.package.jar.type>uber-jar</quarkus.package.jar.type>
     <quarkus-logging-kafka.version>4.0.0</quarkus-logging-kafka.version>
     <skipITs>true</skipITs>
-    <atlas.version>1.2.3</atlas.version>
+    <atlas.version>1.2.4</atlas.version>
     <bouncycastle.version>1.87</bouncycastle.version>
     <tagSuffix/>
   </properties>
